@@ -1,0 +1,103 @@
+Build a modern, fully functional e-commerce website called “Sustain Studio”, a sustainable lifestyle and creative living store.
+
+Theme: Calm, cozy, minimal, and aesthetic — inspired by sustainability and art. The website should look human-designed, not generic or AI-made. Use soft, matte colors, elegant typography, and smooth animations.
+
+🌿 Website Concept
+
+Sustain Studio combines four categories:
+
+Eco Living: Recycled notebooks, bamboo pens, jute bags, reusable bottles, clay planters, organic soaps.
+
+Art & Craft: Brushes, paints, sketchbooks, DIY kits, handmade supplies.
+
+Home Décor: Boho wall hangings, candles, fairy lights, minimalist posters, planters.
+
+Study & Productivity: Planners, sticky notes, pastel stationery, digital templates, organizers.
+
+The website should showcase aesthetic design + storytelling, where each product includes its origin story, artisan name, and eco impact score.
+
+🌱 Key Features
+
+🛒 Fully working e-commerce functionality (product pages, cart, checkout, payments).
+
+🧮 Carbon Offset Calculator: Shows the estimated carbon impact of each purchase.
+
+🌎 Meet the Maker Section: Product stories with artisan details.
+
+✨ Shop by Vibe: Themed collections (Cottagecore, Minimalist, Earthy, Pastel Academia).
+
+🪞 Shop the Look: Home décor section where users can click a room photo and see all the items featured.
+
+🪴 Build Your Study Corner: Interactive UI to visualize your desk setup with selected items.
+
+💌 Mood Box Subscription: Monthly eco-box option (for self-care, art, or productivity).
+
+🧑‍🎨 Artist Portal: Artists can create profiles, showcase artworks, and link to the products they used.
+
+📦 Order tracking, wishlist, and product reviews.
+
+🌗 Light / Dark / Eco Mode toggle.
+
+🎨 UI & Design Guide
+
+Color Palette:
+
+Sage Green: #A8C3A0
+
+Cream Beige: #F7F4EA
+
+Dusty Rose: #DDB7A0
+
+Matte Charcoal: #2E2E2E
+
+Typography: Playfair Display (headings) + Poppins (body).
+
+Style: Soft shadows, rounded corners (2xl), pastel gradients, minimal icons, organic shapes.
+
+Animation: Subtle fade-ins and scroll reveals (Framer Motion if React).
+
+⚙️ Tech Stack
+
+Frontend: Next.js + Tailwind CSS
+
+Backend: Node.js + Express
+
+Database: MongoDB
+
+Payments: Razorpay or Stripe
+
+CMS: Sanity or Strapi for content management (products, stories, makers).
+
+Hosting: Vercel or Netlify
+
+💫 Extra Functionalities
+
+Blog Section → sustainability tips, DIY ideas, art tutorials
+
+Newsletter subscription popup
+
+Search, filters, sort options
+
+Responsive on all devices (mobile-first)
+
+Accessibility-friendly (alt text, color contrast)
+
+🔧 Deliverables
+
+Landing Page (hero, product highlights, categories, newsletter)
+
+Product Listing + Product Detail Page
+
+About Page (mission + maker stories)
+
+Cart + Checkout Flow
+
+User Authentication (login/signup)
+
+Artist Portal (optional dashboard for creators)
+
+Blog Page
+
+Goal: A visually appealing, fast, responsive e-commerce website that feels calm, handcrafted, and premium. The vibe should be a mix of eco, creative, and aesthetic lifestyle.
+
+Use clean and well-commented code for easy customization. Include sample products and placeholder images.
